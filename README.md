@@ -1,3 +1,4 @@
+![Uploading power BI using DAX.png…]()
 
 Automotive Sales Performance Dashboard | Power BI
 
