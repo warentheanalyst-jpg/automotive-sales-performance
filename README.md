@@ -1,3 +1,4 @@
+<img width="1326" height="527" alt="use of daxin powerbi" src="https://github.com/user-attachments/assets/40acd766-68ba-43a9-b874-d93cabe95c11" />
 ![Uploading power BI using DAX.png…]()
 
 Automotive Sales Performance Dashboard | Power BI
